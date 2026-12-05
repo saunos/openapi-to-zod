@@ -3,6 +3,13 @@
   "version": "0.15.0",
   "description": "Generate Zod schemas from an OpenAPI spec",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saunos/openapi-to-zod.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "bin": {
     "openapi-to-zod": "./dist/bin/cli.js"
   },
